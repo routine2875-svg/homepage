@@ -4,175 +4,228 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>스마트워크앤라이프 | 치과 온라인 채널 운영</title>
-<meta name="description" content="치과의 블로그, 인스타그램, 플레이스 소식, 카카오채널을 발행표에 맞춰 운영합니다.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#06332f">
+<title>28마케팅 | 28일을 빈틈없이 채우는 치과 마케팅</title>
+<meta name="description" content="홈페이지, 네이버 블로그, 인스타그램, 당근, 카카오채널. 치과 소식을 28일 동안 빈틈없이 채웁니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sun-typeface/suit@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
 <style>
-:root{--ink:#17322d;--pine:#0f5c4d;--mint:#e8f2ed;--line:#cfdfd7;--sub:#48615a;--sun:#ffd21f;--c0:#0f5c4d;--c1:#c23c17;--c2:#2259b8;--c3:#ffb3c7}
+:root{--deep:#06332f;--deep2:#0b463f;--ink:#0a2623;--enamel:#f8f6ee;--sub:#4c6561;--c0:#ffc93c;--c1:#4fdcae;--c2:#ff8a70;--c3:#ffab4a;--c4:#8fc7ff}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font:400 17px/1.7 "IBM Plex Sans KR","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;word-break:keep-all}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:500 18px/1.65 "SUIT Variable","SUIT","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--c2);outline-offset:3px}
-header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:32px;min-height:72px}
-.brand{font-weight:700;font-size:20px;margin-right:auto}
-nav{display:flex;align-items:center;gap:32px;font-weight:500}
-nav a:hover{color:var(--pine);text-decoration:underline;text-underline-offset:6px}
-.btn{display:inline-block;background:var(--pine);color:#fff;font-weight:700;padding:14px 26px;border-radius:6px}
-.btn:hover,nav .btn:hover{background:var(--ink);color:#fff;text-decoration:none}
-nav .btn{padding:9px 18px}
-.btn.line{background:none;color:var(--pine);box-shadow:inset 0 0 0 2px var(--pine)}
-#menu{display:none;font:inherit;font-weight:700;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:7px 14px;cursor:pointer}
-.hero{background:var(--mint)}
-.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:84px 0}
-h1{font-size:clamp(36px,4.7vw,58px);line-height:1.25;letter-spacing:-.04em}
-.hero p{margin:20px 0 30px;font-size:19px;max-width:25em}
-.acts{display:flex;flex-wrap:wrap;gap:12px}
-.hero svg{width:100%;height:auto;display:block}
-.sec{padding:100px 0}
-h2{font-size:clamp(28px,3.3vw,40px);line-height:1.3;letter-spacing:-.035em}
-.lead{color:var(--sub);margin-top:10px;font-size:18px}
-.ch{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:48px}
-.ch svg{width:52px;height:52px;display:block}
-.ch h3{font-size:22px;margin:18px 0 6px}
-.ch p{color:var(--sub)}
-.plan{background:var(--mint)}
-.plan .wrap{display:grid;grid-template-columns:4fr 7fr;gap:56px;align-items:center}
-.pick{display:flex;flex-wrap:wrap;gap:8px;padding:0;border:0;margin-top:26px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 7px var(--ink)}
+h1,h2,h3{font-weight:800;letter-spacing:-.045em;line-height:1.16}
+/* 상단 */
+header{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff}
+header .wrap{display:flex;align-items:center;min-height:72px}
+.brand{font-weight:800;font-size:23px;letter-spacing:-.04em;margin-right:auto}
+#nav{display:flex;align-items:center;gap:36px;font-size:17px}
+#nav a:hover{text-decoration:underline;text-underline-offset:7px}
+#nav .go{background:var(--enamel);color:var(--ink);font-weight:700;padding:9px 20px;border-radius:99px}
+#nav .go:hover{background:var(--c0);text-decoration:none}
+#menu{display:none;font:inherit;font-weight:700;color:#fff;background:none;border:1px solid #ffffff70;border-radius:99px;padding:6px 18px;cursor:pointer}
+/* 첫 화면 */
+.hero{background:var(--deep);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr minmax(0,560px);gap:40px;align-items:center;padding:28px 0 72px}
+h1{font-size:clamp(50px,6.7vw,100px);line-height:1.06;letter-spacing:-.06em}
+.hero .say{font-size:20px;max-width:23em;margin:28px 0 40px;color:#d5e5e0}
+.pick{border:0;padding:0;display:flex;flex-wrap:wrap;gap:10px;max-width:520px}
+.pick legend{font-weight:700;margin-bottom:14px;padding:0}
 .pick label{position:relative}
-.pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
-.pick span{display:block;padding:7px 15px;border:1px solid var(--ink);border-radius:6px;font-weight:500;font-size:16px;background:#fff}
-.pick input:checked+span{background:var(--k);color:var(--t);border-color:var(--k)}
-.pick input:focus-visible+span{outline:3px solid var(--c2);outline-offset:3px}
-.sum{margin-top:22px;font-weight:700;font-size:20px}
-.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.cal div{background:#fff;padding:7px 9px;font-size:14px}
-.cal .h{font-weight:700}
-.cal .d{position:relative;min-height:72px;display:flex;flex-direction:column;justify-content:space-between}
-.cal b{font-size:12px;font-weight:500;line-height:1.35;padding:3px 6px;border-radius:3px}
-ol{list-style:none;padding:0;margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s}
-li{counter-increment:s;border-top:2px solid var(--pine);padding-top:20px}
-li::before{content:counter(s);font-size:34px;font-weight:700;color:var(--pine);line-height:1.2}
-li h3{font-size:21px;margin:8px 0 4px}
-li p{color:var(--sub)}
-.faq{padding-top:0}
-.faq .wrap{display:grid;grid-template-columns:4fr 7fr;gap:56px}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:700;font-size:19px;padding:20px 0}
-details p{padding:0 0 22px;color:var(--sub)}
-.ask{background:var(--pine);color:#fff;padding:72px 0}
-.ask p{margin-top:12px;font-size:18px}
-footer{background:var(--ink);color:#fff;padding:48px 0;font-size:15px}
-footer .wrap{display:flex;justify-content:space-between;gap:32px}
-footer nav{gap:24px;align-items:start}footer nav a:hover{color:#fff}
-dl{display:grid;grid-template-columns:auto 1fr;gap:6px 24px}
-dt{font-weight:700}
-@media(max-width:900px){
+.pick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.pick span{display:block;padding:9px 19px;border-radius:99px;font-weight:700;font-size:17px;box-shadow:inset 0 0 0 2px #ffffff60;transition:background .2s,color .2s}
+.pick input:checked+span{background:var(--k);color:var(--ink);box-shadow:none}
+.pick input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.mouth{position:relative}
+.mouth svg{display:block;width:100%;height:auto}
+.tooth path.b{fill:var(--f,transparent);stroke:var(--s,#ffffff55);stroke-width:2.500;transition:fill .35s,stroke .35s;transition-delay:var(--w,0ms)}
+.tooth path.g{fill:none;stroke:#0a262359;stroke-width:2.500;stroke-linecap:round}
+.tooth.off path.g{stroke:#ffffff22}
+.tooth text{font:700 15px "SUIT Variable","SUIT","Noto Sans KR",sans-serif;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.tooth.off text{fill:#ffffff90}
+.tooth.on path.b{stroke:#fff;stroke-width:5}
+.mid{position:absolute;inset:27% 24%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none}
+.mid b{font-size:clamp(84px,11.500vw,160px);font-weight:800;letter-spacing:-.07em;line-height:.95}
+.mid p{font-weight:700;font-size:clamp(16px,1.6vw,20px);line-height:1.4;min-height:2.8em;margin-top:10px}
+/* 채널 */
+.sec{padding:128px 0}
+h2{font-size:clamp(36px,5vw,68px)}
+.top{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:56px}
+.top p{color:var(--sub);max-width:19em}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.card{background:var(--k);border-radius:28px;padding:34px 34px 0;grid-column:span 2;overflow:hidden;display:flex;flex-direction:column;min-height:480px}
+.card.w{grid-column:span 3}
+.card h3{font-size:32px}
+.card>p{margin:10px 0 32px;max-width:21em}
+.m{margin-top:auto;background:#fff;border-radius:16px 16px 0 0;height:264px;overflow:hidden;font-size:15px;line-height:1.5}
+.m strong{font-weight:800;letter-spacing:-.02em}
+.ln{display:block;height:8px;border-radius:4px;background:#dfe7e4;margin-top:10px}
+.web{display:grid;grid-template-rows:38px 1fr}
+.web .u{background:#eaf0ee;display:flex;align-items:center;gap:7px;padding:0 16px}
+.web .u i{width:10px;height:10px;border-radius:50%;background:#b7c8c3}
+.web .u span{background:#fff;border-radius:99px;font-size:13px;padding:2px 16px;margin-left:10px;color:var(--sub)}
+.web .p{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;padding:24px;align-items:start}
+.web strong{font-size:23px;line-height:1.3;display:block}
+.web svg,.blog svg{width:100%;display:block;border-radius:10px}
+.blog{padding:26px 28px;display:grid;grid-template-columns:1fr 132px;gap:24px}
+.blog strong{font-size:22px;line-height:1.35;display:block}
+.blog small{color:var(--sub);font-size:14px}
+.ins{width:min(250px,100%);margin-inline:auto;padding:14px 14px 0}
+.ins .sq{background:var(--deep);color:var(--enamel);border-radius:10px;aspect-ratio:1;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.ins .sq strong{font-size:27px;line-height:1.22}
+.near{padding:24px}
+.near .who{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.near .who i{width:42px;height:42px;border-radius:50%;background:var(--c3)}
+.near strong{font-size:19px;display:block}.near small{color:var(--sub);font-size:14px;display:block}
+.talk{background:#dcebf8;padding:22px 20px}
+.talk div{background:#fff;border-radius:4px 16px 16px;padding:14px 17px;width:88%;margin-bottom:10px}
+.talk .me{background:var(--c0);border-radius:16px 4px 16px 16px;width:max-content;margin-left:auto}
+.note{color:var(--sub);font-size:15px;margin-top:20px}
+/* 진행 */
+.how{background:var(--enamel)}
+ol{list-style:none;padding:0;margin-top:64px}
+ol li{display:grid;grid-template-columns:150px 5fr 6fr;align-items:center;gap:24px;padding:36px 0;border-top:2px solid var(--ink);counter-increment:s}
+ol{counter-reset:s}
+ol li::before{content:counter(s);font-size:104px;font-weight:800;line-height:.9;letter-spacing:-.06em}
+ol h3{font-size:clamp(27px,3vw,40px)}
+ol p{font-size:19px;color:var(--sub);max-width:26em}
+/* 질문 */
+.faq .wrap{display:grid;grid-template-columns:5fr 7fr;gap:56px}
+details{border-bottom:2px solid var(--ink)}
+summary{cursor:pointer;list-style:none;font-weight:700;font-size:23px;letter-spacing:-.03em;padding:26px 0;display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(var(--ink),var(--ink)) center/18px 3px no-repeat,linear-gradient(var(--ink),var(--ink)) center/3px 18px no-repeat}
+details[open] summary::after{background:linear-gradient(var(--ink),var(--ink)) center/18px 3px no-repeat}
+summary:focus-visible{outline-color:var(--ink);box-shadow:none}
+details p{padding:0 48px 28px 0;color:var(--sub)}
+/* 상담 */
+.ask{background:var(--c0);padding:112px 0}
+.ask p{font-size:21px;margin-top:24px}
+footer{background:var(--ink);color:#dbe7e4;padding:60px 0;font-size:16px}
+footer .wrap{display:flex;justify-content:space-between;align-items:start;gap:40px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 26px}
+dt{font-weight:700;color:#fff}
+@media(max-width:940px){
  #menu{display:block}
- header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px}
- header nav.open{display:flex}
- header nav a{padding:12px 0}header nav .btn{margin-top:8px;text-align:center;padding:12px}
- .hero .wrap,.plan .wrap,.faq .wrap{grid-template-columns:1fr;gap:36px}
- .hero .wrap{padding:52px 0}
- .sec{padding:68px 0}.faq{padding-top:0}
- .ch{grid-template-columns:1fr 1fr;gap:36px 24px}
- ol{grid-template-columns:1fr;gap:28px}
- .cal div{padding:5px}.cal .d{min-height:50px}
- .cal b{height:10px;font-size:0;padding:0;overflow:hidden;color:transparent!important}
- footer .wrap{flex-direction:column}
+ #nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--deep);flex-direction:column;align-items:stretch;gap:0;padding:4px 24px 26px}
+ #nav.open{display:flex}#nav a{padding:13px 0;font-size:19px}#nav .go{text-align:center;margin-top:10px}
+ .hero .wrap{grid-template-columns:1fr;padding:36px 0 56px;gap:32px}
+ .hero .say{margin:20px 0 28px;font-size:18px}
+ .mouth{width:min(520px,100%);margin-inline:auto}
+ .mid b{font-size:min(27vw,150px)}
+ .sec{padding:84px 0}.top{display:block;margin-bottom:36px}.top p{margin-top:14px}
+ .card,.card.w{grid-column:span 6;min-height:0;padding:28px 24px 0}
+ ol{margin-top:40px}ol li{grid-template-columns:64px 1fr;gap:6px 16px;padding:26px 0}ol li::before{font-size:60px;grid-row:span 2}
+ .faq .wrap{grid-template-columns:1fr;gap:24px}summary{font-size:20px;padding:22px 0}
+ .ask{padding:76px 0}footer .wrap{flex-direction:column}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:480px){.wrap{width:calc(100% - 40px)}.blog{grid-template-columns:1fr 92px;padding:22px 20px;gap:16px}.web .p{padding:20px;gap:14px}.web strong,.blog strong{font-size:19px}.pick span{padding:8px 15px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
- <a class="brand" href="#top">스마트워크앤라이프</a>
+ <a class="brand" href="#top">28마케팅</a>
  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
- <nav id="nav" aria-label="주 메뉴"><a href="#service">서비스</a><a href="#plan">발행표</a><a href="#how">진행 방법</a><a href="#faq">자주 묻는 질문</a><a class="btn" href="#ask">상담 안내</a></nav>
+ <nav id="nav" aria-label="주 메뉴"><a href="#channel">채널</a><a href="#how">진행 방법</a><a href="#faq">자주 묻는 질문</a><a class="go" href="#ask">상담 안내</a></nav>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
  <div>
-  <h1>원장님은 진료,<br>치과 홍보는 저희가</h1>
-  <p>블로그부터 카카오채널까지, 함께 정한 발행표대로 글을 쓰고 올립니다.</p>
-  <div class="acts"><a class="btn" href="#ask">상담 안내</a><a class="btn line" href="#service">서비스 보기</a></div>
+  <h1>28일,<br>빈틈없이<br>채웁니다</h1>
+  <p class="say">사랑니를 뺀 성인 치아는 28개, 4주도 28일입니다. 치과 소식이 빠지는 날 없이 다섯 채널을 채워 드립니다.</p>
+  <fieldset class="pick" id="pick"><legend>채널을 빼면 빈자리가 보입니다</legend></fieldset>
  </div>
- <svg viewBox="0 0 540 420" role="img" aria-label="거리에 있는 치과 건물 그림">
-  <circle cx="440" cy="84" r="40" fill="#ffd21f"/>
-  <path d="M0 380h540" stroke="#17322d" stroke-width="4"/>
-  <rect x="20" y="210" width="110" height="168" fill="#b9d1c6"/><rect x="418" y="180" width="104" height="198" fill="#b9d1c6"/>
-  <g fill="#e8f2ed"><path d="M40 232h26v30H40zM84 232h26v30H84zM40 284h26v30H40zM84 284h26v30H84zM438 206h26v30h-26zM478 206h26v30h-26zM438 260h26v30h-26zM478 260h26v30h-26z"/></g>
-  <rect x="112" y="96" width="322" height="282" fill="#fff" stroke="#17322d" stroke-width="4"/>
-  <rect x="112" y="96" width="322" height="66" fill="#0f5c4d" stroke="#17322d" stroke-width="4"/>
-  <text x="273" y="140" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" font-family="inherit">우리 동네 치과</text>
-  <g fill="#cfe3f5" stroke="#17322d" stroke-width="3"><path d="M138 184h74v54h-74zM236 184h74v54h-74zM334 184h74v54h-74z"/><path d="M138 272h108v76H138zM340 272h68v76h-68z"/></g>
-  <path d="M262 378V272h62v106" fill="#ffd21f" stroke="#17322d" stroke-width="3"/><circle cx="312" cy="328" r="4" fill="#17322d"/>
-  <path d="M128 258h130l-10 24H118zM330 258h90l10 24h-90z" fill="#c23c17" stroke="#17322d" stroke-width="3"/>
-  <g stroke="#17322d" stroke-width="4"><path d="M62 378v-40M480 378v-40"/></g><circle cx="62" cy="322" r="26" fill="#0f5c4d"/><circle cx="480" cy="322" r="26" fill="#0f5c4d"/>
- </svg>
-</div></section>
-<section class="sec" id="service"><div class="wrap">
- <h2>네 가지 채널을 운영합니다</h2><p class="lead">채널마다 보는 사람이 달라서 글도 다르게 씁니다.</p>
- <div class="ch">
-  <article><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="10" fill="var(--c0)"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14h22v24H15zM21 22h10M21 30h7"/></g></svg><h3>블로그</h3><p>치료를 검색하는 환자에게 자세히 설명합니다.</p></article>
-  <article><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="10" fill="var(--c1)"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="24" height="24" rx="6"/><circle cx="26" cy="26" r="5.500"/></g></svg><h3>인스타그램</h3><p>치과의 분위기와 일상을 사진과 카드로 보여줍니다.</p></article>
-  <article><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="10" fill="var(--c2)"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M26 40s11-10 11-18a11 11 0 0 0-22 0c0 8 11 18 11 18z"/><circle cx="26" cy="22" r="3"/></g></svg><h3>플레이스 소식</h3><p>지도에서 찾은 환자에게 바뀐 진료 시간과 소식을 알립니다.</p></article>
-  <article><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="10" fill="var(--c3)"/><g fill="none" stroke="#17322d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M13 15h26v18H27l-7 6v-6h-7z"/></g></svg><h3>카카오채널</h3><p>다니던 환자에게 검진 시기 같은 안내를 보냅니다.</p></article>
+ <div class="mouth">
+  <svg id="arch" viewBox="0 0 560 680" role="img" aria-label="치아 28개로 그린 4주 발행표 예시. 치아 하나가 하루입니다."></svg>
+  <div class="mid"><b id="num">28</b><p id="info" aria-live="polite"></p></div>
  </div>
 </div></section>
-<section class="sec plan" id="plan"><div class="wrap">
- <div><h2>언제 무엇이<br>올라가는지<br>미리 봅니다</h2><p class="lead">채널을 눌러 4주 발행표 예시를 확인해 보세요.</p>
-  <fieldset class="pick" id="pick" aria-label="채널 선택"></fieldset><p class="sum" id="sum" aria-live="polite"></p></div>
- <div class="cal" id="cal"></div>
+
+<section class="sec" id="channel"><div class="wrap">
+ <div class="top"><h2>같은 소식도<br>채널마다 다르게</h2><p>보는 사람과 보는 순간이 다르니 제목부터 새로 씁니다.</p></div>
+ <div class="grid">
+  <article class="card w" style="--k:var(--c0)"><h3>홈페이지</h3><p>검색으로 들어온 환자가 오래 머물며 읽는 글을 쌓습니다.</p>
+   <div class="m web" aria-hidden="true"><div class="u"><i></i><i></i><i></i><span>우리 치과 홈페이지</span></div><div class="p"><div><strong>임플란트 상담 전에 준비하면 좋은 것</strong><i class="ln"></i><i class="ln" style="width:92%"></i><i class="ln" style="width:60%"></i></div>
+   <svg viewBox="0 0 200 150"><rect width="200" height="150" fill="#06332f"/><path d="M100 32c-13-9-42-8-42 22 0 26 12 32 16 58 3 17 15 15 17-2 2-13 4-20 9-20s7 7 9 20c2 17 14 19 17 2 4-26 16-32 16-58 0-30-29-31-42-22z" fill="#f8f6ee"/></svg></div></div></article>
+  <article class="card w" style="--k:var(--c1)"><h3>네이버 블로그</h3><p>환자가 실제로 검색하는 질문에 차근차근 답합니다.</p>
+   <div class="m blog" aria-hidden="true"><div><strong>스케일링을 하면 이가 시린 이유</strong><small>우리 동네 치과</small><i class="ln"></i><i class="ln"></i><i class="ln" style="width:86%"></i><i class="ln"></i><i class="ln" style="width:55%"></i></div>
+   <svg viewBox="0 0 132 190"><rect width="132" height="190" fill="#c9f3e4"/><g transform="rotate(18 66 95)"><rect x="57" y="58" width="18" height="140" rx="9" fill="#06332f"/><rect x="50" y="14" width="32" height="54" rx="8" fill="#fff"/><path d="M58 22v38M66 22v38M74 22v38" stroke="#4fdcae" stroke-width="4" stroke-linecap="round"/></g></svg></div></article>
+  <article class="card" style="--k:var(--c2)"><h3>인스타그램</h3><p>넘겨 보는 사이 눈에 들어오는 카드로 만듭니다.</p>
+   <div class="m" aria-hidden="true"><div class="ins"><div class="sq"><strong>칫솔,<br>언제<br>바꾸셨어요?</strong><span>넘겨서 확인하기</span></div></div></div></article>
+  <article class="card" style="--k:var(--c3)"><h3>당근</h3><p>가까이 사는 이웃에게 동네 치과 소식을 전합니다.</p>
+   <div class="m near" aria-hidden="true"><div class="who"><i></i><div><strong style="font-size:17px">우리 동네 치과</strong><small>동네 소식</small></div></div><strong>이번 주 야간 진료 안내</strong><p>퇴근 후에도 들르실 수 있게 진료 시간을 알려 드려요.</p><i class="ln"></i><i class="ln" style="width:70%"></i></div></article>
+  <article class="card" style="--k:var(--c4)"><h3>카카오채널</h3><p>다니던 환자에게 필요한 안내를 바로 보냅니다.</p>
+   <div class="m talk" aria-hidden="true"><div><strong>정기 검진 시기 안내</strong><br>마지막 검진 후 얼마나 지났는지 확인해 보세요.</div><div class="me">예약하고 싶어요</div><div>원하시는 날짜를 알려 주세요.</div></div></article>
+ </div>
+ <p class="note">화면은 이해를 돕기 위한 예시입니다.</p>
 </div></section>
-<section class="sec" id="how"><div class="wrap">
- <h2>진행 방법</h2>
+
+<section class="sec how" id="how"><div class="wrap">
+ <h2>원장님이 하실 일은<br>확인뿐입니다</h2>
  <ol>
-  <li><h3>치과 파악</h3><p>진료 과목과 지역, 지금 쓰는 채널을 확인합니다.</p></li>
-  <li><h3>발행표 합의</h3><p>어느 채널에 무엇을 언제 올릴지 한 달 단위로 정합니다.</p></li>
-  <li><h3>원고 확인과 발행</h3><p>원장님이 내용을 확인한 글만 정한 날짜에 올립니다.</p></li>
+  <li><h3>우리 치과를 파악합니다</h3><p>진료 과목과 지역, 지금 쓰는 채널을 먼저 살펴봅니다.</p></li>
+  <li><h3>28일을 함께 채웁니다</h3><p>어느 날 어느 채널에 무엇을 올릴지 발행표로 정합니다.</p></li>
+  <li><h3>확인한 글만 올립니다</h3><p>원장님이 내용을 확인한 글을 정한 날짜에 발행합니다.</p></li>
  </ol>
 </div></section>
+
 <section class="sec faq" id="faq"><div class="wrap">
- <h2>자주 묻는 질문</h2>
+ <h2>자주 묻는<br>질문</h2>
  <div>
-  <details open><summary>네 채널을 모두 해야 하나요?</summary><p>아니요. 치과에 필요한 채널만 골라 발행표를 만듭니다.</p></details>
+  <details open><summary>다섯 채널을 모두 해야 하나요?</summary><p>치과에 필요한 채널을 함께 골라 발행표를 만듭니다.</p></details>
   <details><summary>올리기 전에 글을 볼 수 있나요?</summary><p>네. 원장님이 내용을 확인한 글만 올립니다.</p></details>
   <details><summary>글 주제는 누가 정하나요?</summary><p>진료 과목과 지역에 맞춰 저희가 제안하고, 원장님과 함께 정합니다.</p></details>
  </div>
 </div></section>
+
 <section class="ask" id="ask"><div class="wrap">
- <h2>상담 안내</h2>
+ <h2>다음 28일,<br>비워 두지 마세요</h2>
  <!-- 연락처가 정해지면 아래 문장을 전화번호나 카카오채널 링크로 바꾸세요 -->
  <p>상담 연락처를 준비하고 있습니다. 곧 이곳에 안내하겠습니다.</p>
 </div></section>
 </main>
-<footer><div class="wrap"><dl>
+<footer><div class="wrap"><a class="brand" href="#top">28마케팅</a><dl>
  <dt>상호</dt><dd>스마트워크앤라이프</dd>
  <dt>성명</dt><dd>손상현</dd>
  <dt>사업장 소재지</dt><dd>서울특별시 강남구 삼성로 629, 301동 201호(삼성동, 삼성동센트럴아이파크)</dd>
-</dl><nav aria-label="바닥 메뉴"><a href="#service">서비스</a><a href="#how">진행 방법</a><a href="#faq">자주 묻는 질문</a></nav></div></footer>
+</dl></div></footer>
 <script>
-// [채널, 발행 요일(0=월 … 6=일), 글자색]
-const ch=[["블로그",[0,3],"#fff"],["인스타그램",[1,4],"#fff"],["플레이스 소식",[2],"#fff"],["카카오채널",[5],"var(--ink)"]],on=[1,1,1,1];
 const $=i=>document.getElementById(i);
-$("pick").innerHTML=ch.map((c,i)=>`<label style="--k:var(--c${i});--t:${c[2]}"><input type="checkbox" data-i="${i}" checked><span>${c[0]}</span></label>`).join("");
-function draw(){
- let n=0,h=[..."월화수목금토일"].map(x=>`<div class="h">${x}</div>`).join("");
- for(let d=0;d<28;d++){
-  const i=ch.findIndex((c,i)=>on[i]&&c[1].includes(d%7));
-  if(i<0)h+=`<div class="d">${d+1}</div>`;
-  else{n++;h+=`<div class="d">${d+1}<b style="background:var(--c${i});color:${ch[i][2]}">${ch[i][0].split(" ")[0]}</b></div>`}
- }
- $("cal").innerHTML=h;
- $("sum").textContent=n?`이 조합이면 4주에 ${n}건을 올립니다.`:"채널을 하나 이상 선택해 보세요.";
+const ch=["홈페이지","네이버 블로그","인스타그램","당근","카카오채널"],on=ch.map(()=>true);
+const week=[1,2,0,3,1,4,2],day="월화수목금토일"; // 요일별 채널 번호
+$("pick").insertAdjacentHTML("beforeend",ch.map((c,i)=>`<label style="--k:var(--c${i})"><input type="checkbox" data-i="${i}" checked><span>${c}</span></label>`).join(""));
+
+// 치아 배열: 가운데에서 바깥으로 [너비, 깊이]
+const size=[[47,38],[39,35],[41,42],[43,50],[45,52],[60,62],[57,60]];
+const row=[...size].reverse().concat(size),CX=280,CY=340,RX=204,RY=276,GAP=5;
+function along(){ // 위쪽 반원을 같은 간격으로 걷기
+ const pts=[];let len=0,px,py;
+ for(let a=Math.PI;a<=2*Math.PI+1e-6;a+=.002){const x=CX+RX*Math.cos(a),y=CY+RY*Math.sin(a);if(px!==undefined)len+=Math.hypot(x-px,y-py);pts.push([len,x,y,a]);px=x;py=y}
+ return pts}
+const pts=along(),total=pts.at(-1)[0],used=row.reduce((s,r)=>s+r[0]+GAP,0),k=(total-26)/used;
+function shape(w,d,mol){let p="";for(let i=0;i<48;i++){const t=i/48*2*Math.PI,c=Math.cos(t),s=Math.sin(t),n=mol?3.2:2.7,r=Math.pow(Math.abs(c)**n+Math.abs(s)**n,-1/n)*(mol?1-.05*Math.cos(4*t)**2*(Math.abs(c)>.9||Math.abs(s)>.9?1:0):1);p+=(i?"L":"M")+(c*r*w/2).toFixed(1)+" "+(s*r*d/2).toFixed(1)}return p+"Z"}
+let html="";
+for(let n=0;n<28;n++){
+ const j=n%14;let at=13;for(let q=0;q<j;q++)at+=(row[q][0]+GAP)*k;at+=(row[j][0]+GAP)*k/2;
+ let [,x,y,a]=pts.find(p=>p[0]>=at),rot=Math.atan2(RX*Math.sin(a),RY*Math.cos(a))*180/Math.PI+90;
+ if(n>13){x=2*CX-x;y=2*CY-y;rot+=180}
+ const w=row[j][0]*k,d=row[j][1],mol=w>50*k,groove=mol?`<path class="g" d="M${-w*.3} ${-d*.3}Q0 ${-d*.1} ${w*.3} ${-d*.3}M${-w*.3} ${d*.3}Q0 ${d*.1} ${w*.3} ${d*.3}"/>`:`<path class="g" d="M${-w*.24} ${-d*.3}Q0 ${-d*.42} ${w*.24} ${-d*.3}"/>`;
+ html+=`<g class="tooth" data-n="${n}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><g transform="rotate(${rot.toFixed(1)})"><path class="b" d="${shape(w,d,mol)}"/></g><text>${n+1}</text></g>`;
 }
-$("pick").addEventListener("change",e=>{on[e.target.dataset.i]=e.target.checked;draw()});
-draw();
+$("arch").innerHTML=html;
+const teeth=[...document.querySelectorAll(".tooth")];
+function rest(){const n=teeth.filter((_,i)=>on[week[i%7]]).length;$("num").textContent=n;$("info").innerHTML=n==28?"빈자리 없는<br>4주 발행표 예시":`건 발행<br>빈자리 ${28-n}일`}
+function paint(first){teeth.forEach((t,i)=>{const c=week[i%7],v=on[c];t.classList.toggle("off",!v);t.style.setProperty("--w",first?i*45+"ms":"0ms");t.style.setProperty("--f",v?`var(--c${c})`:"transparent");t.style.setProperty("--s",v?`var(--c${c})`:"#ffffff55")});rest()}
+function look(t){teeth.forEach(x=>x.classList.toggle("on",x===t));if(!t)return rest();const n=+t.dataset.n,c=week[n%7];$("num").textContent=n+1;$("info").innerHTML=`일째 ${day[n%7]}요일<br>${on[c]?ch[c]:"비어 있음"}`}
+$("arch").addEventListener("pointerover",e=>look(e.target.closest(".tooth")));
+$("arch").addEventListener("pointerleave",()=>look(null));
+$("pick").addEventListener("change",e=>{on[e.target.dataset.i]=e.target.checked;paint()});
+teeth.forEach(t=>t.classList.add("off"));rest();
+requestAnimationFrame(()=>requestAnimationFrame(()=>paint(true)));
+
 const menu=$("menu"),nav=$("nav"),open=v=>{nav.classList.toggle("open",v);menu.setAttribute("aria-expanded",v)};
 menu.onclick=()=>open(!nav.classList.contains("open"));
 nav.addEventListener("click",e=>{if(e.target.closest("a"))open(false)});
